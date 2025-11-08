@@ -1,0 +1,4 @@
+/content/AAGNet/weights/weight_on_MFInstseg.pth
+/content/AAGNet/weights/attr_stat.json
+/content/AAGNet/weights/weight_on_MFInstseg.pth
+/content/AAGNet/weights/attr_stat.json
